@@ -1,0 +1,55 @@
+server:
+  port: ${SERVER_PORT:8083}
+  shutdown: graceful
+
+spring:
+  application:
+    name: trip-planner-service
+  jackson:
+    serialization:
+      write-dates-as-timestamps: false
+    default-property-inclusion: always
+
+yatramitra:
+  places-service:
+    url: ${PLACES_SERVICE_URL:http://localhost:8081}
+    connect-timeout: 2s
+    read-timeout: 5s
+  route-service:
+    url: ${ROUTE_SERVICE_URL:http://localhost:8082}
+    connect-timeout: 2s
+    read-timeout: 5s
+  cors-allowed-origins: ${CORS_ALLOWED_ORIGINS:http://localhost:5173}
+  # All amounts are INR and approximate. Update them here (or via env vars) when prices change.
+  costs:
+    petrol-per-litre: ${PETROL_PRICE:105}
+    diesel-per-litre: ${DIESEL_PRICE:92}
+    child-factor: 0.6               # children eat / pay ~60%
+    min-rental-km-per-day: 250      # typical minimum billing for hired vehicles in India
+    local-km-per-sightseeing-day: 40
+    buffer-percent: 10
+    meal-rates:                     # per person per meal
+      BUDGET:   { BREAKFAST: 80,  LUNCH: 150, SNACKS: 50,  DINNER: 170 }
+      STANDARD: { BREAKFAST: 130, LUNCH: 260, SNACKS: 90,  DINNER: 290 }
+      PREMIUM:  { BREAKFAST: 300, LUNCH: 600, SNACKS: 200, DINNER: 700 }
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,prometheus,metrics
+  endpoint:
+    health:
+      probes:
+        enabled: true
+  metrics:
+    tags:
+      application: ${spring.application.name}
+    distribution:
+      percentiles-histogram:
+        http.server.requests: true
+        yatramitra.trip.plans: true
+
+springdoc:
+  swagger-ui:
+    path: /swagger-ui.html

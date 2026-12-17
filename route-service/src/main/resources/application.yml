@@ -1,0 +1,33 @@
+server:
+  port: ${SERVER_PORT:8082}
+  shutdown: graceful
+
+spring:
+  application:
+    name: route-service
+
+yatramitra:
+  cors:
+    allowed-origins: ${CORS_ALLOWED_ORIGINS:http://localhost:5173}
+  route:
+    road-factor: 1.3          # straight-line km x factor = estimated road km (fallback only)
+    osrm:
+      enabled: ${YATRAMITRA_ROUTE_OSRM_ENABLED:false}
+      url: ${YATRAMITRA_ROUTE_OSRM_URL:http://localhost:5000}
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,prometheus,metrics
+  endpoint:
+    health:
+      probes:
+        enabled: true
+  metrics:
+    tags:
+      application: ${spring.application.name}
+
+springdoc:
+  swagger-ui:
+    path: /swagger-ui.html

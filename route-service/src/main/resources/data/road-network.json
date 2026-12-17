@@ -1,0 +1,677 @@
+{
+  "cities": [
+    {
+      "code": "MUM",
+      "name": "Mumbai",
+      "state": "Maharashtra",
+      "lat": 19.076,
+      "lon": 72.8777
+    },
+    {
+      "code": "PNQ",
+      "name": "Pune",
+      "state": "Maharashtra",
+      "lat": 18.5204,
+      "lon": 73.8567
+    },
+    {
+      "code": "HYD",
+      "name": "Hyderabad",
+      "state": "Telangana",
+      "lat": 17.385,
+      "lon": 78.4867
+    },
+    {
+      "code": "BLR",
+      "name": "Bengaluru",
+      "state": "Karnataka",
+      "lat": 12.9716,
+      "lon": 77.5946
+    },
+    {
+      "code": "MAA",
+      "name": "Chennai",
+      "state": "Tamil Nadu",
+      "lat": 13.0827,
+      "lon": 80.2707
+    },
+    {
+      "code": "TIR",
+      "name": "Tirupati",
+      "state": "Andhra Pradesh",
+      "lat": 13.6288,
+      "lon": 79.4192
+    },
+    {
+      "code": "VJA",
+      "name": "Vijayawada",
+      "state": "Andhra Pradesh",
+      "lat": 16.5062,
+      "lon": 80.648
+    },
+    {
+      "code": "VTZ",
+      "name": "Visakhapatnam",
+      "state": "Andhra Pradesh",
+      "lat": 17.6868,
+      "lon": 83.2185
+    },
+    {
+      "code": "SSM",
+      "name": "Srisailam",
+      "state": "Andhra Pradesh",
+      "lat": 16.0733,
+      "lon": 78.8682
+    },
+    {
+      "code": "WGL",
+      "name": "Warangal",
+      "state": "Telangana",
+      "lat": 17.9689,
+      "lon": 79.5941
+    },
+    {
+      "code": "MYS",
+      "name": "Mysuru",
+      "state": "Karnataka",
+      "lat": 12.2958,
+      "lon": 76.6394
+    },
+    {
+      "code": "GOI",
+      "name": "Goa",
+      "state": "Goa",
+      "lat": 15.4909,
+      "lon": 73.8278
+    },
+    {
+      "code": "SDI",
+      "name": "Shirdi",
+      "state": "Maharashtra",
+      "lat": 19.7645,
+      "lon": 74.4777
+    },
+    {
+      "code": "NSK",
+      "name": "Nashik",
+      "state": "Maharashtra",
+      "lat": 19.9975,
+      "lon": 73.7898
+    },
+    {
+      "code": "DEL",
+      "name": "Delhi",
+      "state": "Delhi",
+      "lat": 28.6139,
+      "lon": 77.209
+    },
+    {
+      "code": "AGR",
+      "name": "Agra",
+      "state": "Uttar Pradesh",
+      "lat": 27.1767,
+      "lon": 78.0081
+    },
+    {
+      "code": "MTR",
+      "name": "Mathura",
+      "state": "Uttar Pradesh",
+      "lat": 27.4924,
+      "lon": 77.6737
+    },
+    {
+      "code": "JAI",
+      "name": "Jaipur",
+      "state": "Rajasthan",
+      "lat": 26.9124,
+      "lon": 75.7873
+    },
+    {
+      "code": "VNS",
+      "name": "Varanasi",
+      "state": "Uttar Pradesh",
+      "lat": 25.3176,
+      "lon": 82.9739
+    },
+    {
+      "code": "PRY",
+      "name": "Prayagraj",
+      "state": "Uttar Pradesh",
+      "lat": 25.4358,
+      "lon": 81.8463
+    },
+    {
+      "code": "LKO",
+      "name": "Lucknow",
+      "state": "Uttar Pradesh",
+      "lat": 26.8467,
+      "lon": 80.9462
+    },
+    {
+      "code": "UJN",
+      "name": "Ujjain",
+      "state": "Madhya Pradesh",
+      "lat": 23.1765,
+      "lon": 75.7885
+    },
+    {
+      "code": "IDR",
+      "name": "Indore",
+      "state": "Madhya Pradesh",
+      "lat": 22.7196,
+      "lon": 75.8577
+    },
+    {
+      "code": "SOL",
+      "name": "Solapur",
+      "state": "Maharashtra",
+      "lat": 17.6599,
+      "lon": 75.9064
+    },
+    {
+      "code": "KNL",
+      "name": "Kurnool",
+      "state": "Andhra Pradesh",
+      "lat": 15.8281,
+      "lon": 78.0373
+    },
+    {
+      "code": "ATP",
+      "name": "Anantapur",
+      "state": "Andhra Pradesh",
+      "lat": 14.6819,
+      "lon": 77.6006
+    },
+    {
+      "code": "KDP",
+      "name": "Kadapa",
+      "state": "Andhra Pradesh",
+      "lat": 14.4673,
+      "lon": 78.8242
+    },
+    {
+      "code": "SRY",
+      "name": "Suryapet",
+      "state": "Telangana",
+      "lat": 17.1405,
+      "lon": 79.62
+    },
+    {
+      "code": "RJY",
+      "name": "Rajahmundry",
+      "state": "Andhra Pradesh",
+      "lat": 17.0005,
+      "lon": 81.804
+    },
+    {
+      "code": "NLR",
+      "name": "Nellore",
+      "state": "Andhra Pradesh",
+      "lat": 14.4426,
+      "lon": 79.9865
+    },
+    {
+      "code": "MDY",
+      "name": "Mandya",
+      "state": "Karnataka",
+      "lat": 12.5218,
+      "lon": 76.8951
+    },
+    {
+      "code": "VLR",
+      "name": "Vellore",
+      "state": "Tamil Nadu",
+      "lat": 12.9165,
+      "lon": 79.1325
+    },
+    {
+      "code": "CTR",
+      "name": "Chittoor",
+      "state": "Andhra Pradesh",
+      "lat": 13.2172,
+      "lon": 79.1003
+    },
+    {
+      "code": "KLH",
+      "name": "Kolhapur",
+      "state": "Maharashtra",
+      "lat": 16.705,
+      "lon": 74.2433
+    },
+    {
+      "code": "BGM",
+      "name": "Belagavi",
+      "state": "Karnataka",
+      "lat": 15.8497,
+      "lon": 74.4977
+    },
+    {
+      "code": "HBL",
+      "name": "Hubballi",
+      "state": "Karnataka",
+      "lat": 15.3647,
+      "lon": 75.124
+    },
+    {
+      "code": "CTD",
+      "name": "Chitradurga",
+      "state": "Karnataka",
+      "lat": 14.2251,
+      "lon": 76.398
+    },
+    {
+      "code": "ANR",
+      "name": "Ahmednagar",
+      "state": "Maharashtra",
+      "lat": 19.0948,
+      "lon": 74.748
+    },
+    {
+      "code": "NMR",
+      "name": "Neemrana",
+      "state": "Rajasthan",
+      "lat": 27.9874,
+      "lon": 76.3846
+    },
+    {
+      "code": "BHR",
+      "name": "Bharatpur",
+      "state": "Rajasthan",
+      "lat": 27.2152,
+      "lon": 77.4895
+    },
+    {
+      "code": "ADB",
+      "name": "Adilabad",
+      "state": "Telangana",
+      "lat": 19.6641,
+      "lon": 78.532
+    },
+    {
+      "code": "NGP",
+      "name": "Nagpur",
+      "state": "Maharashtra",
+      "lat": 21.1458,
+      "lon": 79.0882
+    },
+    {
+      "code": "SGR",
+      "name": "Sagar",
+      "state": "Madhya Pradesh",
+      "lat": 23.8388,
+      "lon": 78.7378
+    },
+    {
+      "code": "JHS",
+      "name": "Jhansi",
+      "state": "Uttar Pradesh",
+      "lat": 25.4484,
+      "lon": 78.5685
+    },
+    {
+      "code": "GWL",
+      "name": "Gwalior",
+      "state": "Madhya Pradesh",
+      "lat": 26.2183,
+      "lon": 78.1828
+    },
+    {
+      "code": "DHL",
+      "name": "Dhule",
+      "state": "Maharashtra",
+      "lat": 20.9042,
+      "lon": 74.7749
+    },
+    {
+      "code": "KTA",
+      "name": "Kota",
+      "state": "Rajasthan",
+      "lat": 25.2138,
+      "lon": 75.8648
+    }
+  ],
+  "roads": [
+    {
+      "from": "MUM",
+      "to": "PNQ",
+      "km": 150,
+      "highway": "Mumbai-Pune Expressway"
+    },
+    {
+      "from": "MUM",
+      "to": "NSK",
+      "km": 170,
+      "highway": null
+    },
+    {
+      "from": "NSK",
+      "to": "SDI",
+      "km": 85,
+      "highway": null
+    },
+    {
+      "from": "PNQ",
+      "to": "ANR",
+      "km": 120,
+      "highway": null
+    },
+    {
+      "from": "ANR",
+      "to": "SDI",
+      "km": 85,
+      "highway": null
+    },
+    {
+      "from": "PNQ",
+      "to": "SOL",
+      "km": 250,
+      "highway": "NH65"
+    },
+    {
+      "from": "SOL",
+      "to": "HYD",
+      "km": 305,
+      "highway": "NH65"
+    },
+    {
+      "from": "PNQ",
+      "to": "KLH",
+      "km": 230,
+      "highway": "NH48"
+    },
+    {
+      "from": "KLH",
+      "to": "BGM",
+      "km": 110,
+      "highway": "NH48"
+    },
+    {
+      "from": "BGM",
+      "to": "GOI",
+      "km": 150,
+      "highway": "NH748"
+    },
+    {
+      "from": "BGM",
+      "to": "HBL",
+      "km": 100,
+      "highway": "NH48"
+    },
+    {
+      "from": "HBL",
+      "to": "GOI",
+      "km": 165,
+      "highway": null
+    },
+    {
+      "from": "HBL",
+      "to": "CTD",
+      "km": 205,
+      "highway": "NH48"
+    },
+    {
+      "from": "CTD",
+      "to": "BLR",
+      "km": 200,
+      "highway": "NH48"
+    },
+    {
+      "from": "HYD",
+      "to": "KNL",
+      "km": 215,
+      "highway": "NH44"
+    },
+    {
+      "from": "KNL",
+      "to": "ATP",
+      "km": 145,
+      "highway": "NH44"
+    },
+    {
+      "from": "ATP",
+      "to": "BLR",
+      "km": 210,
+      "highway": "NH44"
+    },
+    {
+      "from": "KNL",
+      "to": "KDP",
+      "km": 190,
+      "highway": "NH40"
+    },
+    {
+      "from": "KDP",
+      "to": "TIR",
+      "km": 135,
+      "highway": null
+    },
+    {
+      "from": "HYD",
+      "to": "SRY",
+      "km": 135,
+      "highway": "NH65"
+    },
+    {
+      "from": "SRY",
+      "to": "VJA",
+      "km": 140,
+      "highway": "NH65"
+    },
+    {
+      "from": "VJA",
+      "to": "RJY",
+      "km": 150,
+      "highway": "NH16"
+    },
+    {
+      "from": "RJY",
+      "to": "VTZ",
+      "km": 195,
+      "highway": "NH16"
+    },
+    {
+      "from": "VJA",
+      "to": "NLR",
+      "km": 270,
+      "highway": "NH16"
+    },
+    {
+      "from": "NLR",
+      "to": "TIR",
+      "km": 135,
+      "highway": null
+    },
+    {
+      "from": "NLR",
+      "to": "MAA",
+      "km": 175,
+      "highway": "NH16"
+    },
+    {
+      "from": "HYD",
+      "to": "SSM",
+      "km": 213,
+      "highway": "NH765"
+    },
+    {
+      "from": "HYD",
+      "to": "WGL",
+      "km": 145,
+      "highway": "NH163"
+    },
+    {
+      "from": "BLR",
+      "to": "MDY",
+      "km": 100,
+      "highway": "NH275"
+    },
+    {
+      "from": "MDY",
+      "to": "MYS",
+      "km": 45,
+      "highway": "NH275"
+    },
+    {
+      "from": "BLR",
+      "to": "VLR",
+      "km": 210,
+      "highway": "NH48"
+    },
+    {
+      "from": "VLR",
+      "to": "MAA",
+      "km": 135,
+      "highway": "NH48"
+    },
+    {
+      "from": "MAA",
+      "to": "TIR",
+      "km": 135,
+      "highway": null
+    },
+    {
+      "from": "BLR",
+      "to": "CTR",
+      "km": 170,
+      "highway": null
+    },
+    {
+      "from": "CTR",
+      "to": "TIR",
+      "km": 75,
+      "highway": null
+    },
+    {
+      "from": "CTR",
+      "to": "VLR",
+      "km": 40,
+      "highway": null
+    },
+    {
+      "from": "HYD",
+      "to": "ADB",
+      "km": 300,
+      "highway": "NH44"
+    },
+    {
+      "from": "ADB",
+      "to": "NGP",
+      "km": 200,
+      "highway": "NH44"
+    },
+    {
+      "from": "NGP",
+      "to": "SGR",
+      "km": 380,
+      "highway": "NH44"
+    },
+    {
+      "from": "SGR",
+      "to": "JHS",
+      "km": 205,
+      "highway": "NH44"
+    },
+    {
+      "from": "JHS",
+      "to": "GWL",
+      "km": 100,
+      "highway": "NH44"
+    },
+    {
+      "from": "GWL",
+      "to": "AGR",
+      "km": 120,
+      "highway": "NH44"
+    },
+    {
+      "from": "DEL",
+      "to": "MTR",
+      "km": 180,
+      "highway": "Yamuna Expressway"
+    },
+    {
+      "from": "MTR",
+      "to": "AGR",
+      "km": 55,
+      "highway": "Yamuna Expressway"
+    },
+    {
+      "from": "DEL",
+      "to": "NMR",
+      "km": 125,
+      "highway": "NH48"
+    },
+    {
+      "from": "NMR",
+      "to": "JAI",
+      "km": 155,
+      "highway": "NH48"
+    },
+    {
+      "from": "AGR",
+      "to": "BHR",
+      "km": 55,
+      "highway": "NH21"
+    },
+    {
+      "from": "BHR",
+      "to": "JAI",
+      "km": 185,
+      "highway": "NH21"
+    },
+    {
+      "from": "AGR",
+      "to": "LKO",
+      "km": 335,
+      "highway": "Agra-Lucknow Expressway"
+    },
+    {
+      "from": "LKO",
+      "to": "VNS",
+      "km": 300,
+      "highway": null
+    },
+    {
+      "from": "VNS",
+      "to": "PRY",
+      "km": 120,
+      "highway": "NH19"
+    },
+    {
+      "from": "LKO",
+      "to": "PRY",
+      "km": 200,
+      "highway": null
+    },
+    {
+      "from": "NSK",
+      "to": "DHL",
+      "km": 150,
+      "highway": null
+    },
+    {
+      "from": "DHL",
+      "to": "IDR",
+      "km": 270,
+      "highway": "NH52"
+    },
+    {
+      "from": "IDR",
+      "to": "UJN",
+      "km": 55,
+      "highway": null
+    },
+    {
+      "from": "UJN",
+      "to": "KTA",
+      "km": 280,
+      "highway": null
+    },
+    {
+      "from": "KTA",
+      "to": "JAI",
+      "km": 250,
+      "highway": "NH52"
+    }
+  ]
+}
