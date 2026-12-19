@@ -1,0 +1,13 @@
+# Default owner: anything not matched below
+*                         @yatramitra-labs/platform
+
+# Backend services
+/places-service/          @yatramitra-labs/backend
+/route-service/           @yatramitra-labs/backend
+/trip-planner-service/    @yatramitra-labs/backend
+
+# Frontend
+/frontend/                @yatramitra-labs/frontend
+
+# Repo governance and CI/CD
+/.github/                 @yatramitra-labs/platform
