@@ -11,3 +11,6 @@ frontend/node_modules/
 frontend/dist/
 # OS
 .DS_Store
+
+# Local IDE tool files (VS Code Java modernize extension)
+.github/modernize/
