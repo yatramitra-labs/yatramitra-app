@@ -143,3 +143,6 @@ yatramitra/
 ├── trip-planner-service/   Spring Boot, planning engine
 └── frontend/               React + Vite
 ```
+
+## Contributing
+See [CONTRIBUTING.md](CONTRIBUTING.md) for branch, commit and PR rules.
