@@ -24,3 +24,9 @@ Types: feat, fix, docs, chore, refactor, test, ci
 ## 5. After merge
 git switch main && git pull && git fetch --prune
 git branch -D <your-branch>
+
+## 6. Local checks (one time per laptop)
+python -m pip install pre-commit
+pre-commit install
+
+Never use git commit --no-verify to skip the checks.
