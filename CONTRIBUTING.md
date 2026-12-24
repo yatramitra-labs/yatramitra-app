@@ -30,3 +30,15 @@ python -m pip install pre-commit
 pre-commit install
 
 Never use git commit --no-verify to skip the checks.
+
+## 7. Troubleshooting (Windows, Git Bash)
+
+### npm ci fails with ERR_INVALID_ARG_TYPE
+Cause: the ComSpec variable is empty in Git Bash, so npm cannot run package install scripts.
+Check: echo "$ComSpec"
+Fix: add this line to ~/.bashrc, then open a new Git Bash window:
+[ -z "$ComSpec" ] && export ComSpec='C:\Windows\System32\cmd.exe'
+
+### npm ci fails with EPERM on node_modules
+Cause: another program (VS Code, a dev server, Explorer, antivirus) is holding files.
+Fix: close them, run rm -rf node_modules inside frontend, then run npm ci again.
