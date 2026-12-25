@@ -16,6 +16,10 @@ updates:
         patterns: ["org.springframework*"]
       maven-minor-patch:
         update-types: [minor, patch]
+    # YM-5: hold major updates until PR CI exists (remove after YM-2)
+    ignore:
+      - dependency-name: "*"
+        update-types: ["version-update:semver-major"]
     commit-message:
       prefix: "chore(deps)"
 
@@ -30,6 +34,10 @@ updates:
     groups:
       npm-minor-patch:
         update-types: [minor, patch]
+    # YM-5: hold major updates until PR CI exists (remove after YM-2)
+    ignore:
+      - dependency-name: "*"
+        update-types: ["version-update:semver-major"]
     commit-message:
       prefix: "chore(deps)"
 
